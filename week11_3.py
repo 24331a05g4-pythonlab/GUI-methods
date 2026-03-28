@@ -1,0 +1,13 @@
+import tkinter as tk
+root = tk.Tk()
+root.title("Geometry Methods")
+root.geometry("300x200")
+frame1 = tk.Frame(root) 
+frame1.pack()
+tk.Label(frame1, text="Pack Method").pack()
+frame2 = tk.Frame(root)  
+frame2.pack()
+tk.Label(frame2, text="Grid Method").grid(row=0, column=0)
+tk.Label(frame2, text="Hello").grid(row=0, column=1)
+tk.Label(root, text="Place Method").place(x=100, y=150)  
+root.mainloop()
